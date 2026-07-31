@@ -17,6 +17,7 @@ const Navbar = () => {
     email: "devesh@example.com",
     isAdmin: true,
   };
+  const firstLetter = user.name.charAt(0).toUpperCase();
 
   const { cartCount, setCartOpen } = {
     cartCount: 5,
@@ -132,10 +133,14 @@ const Navbar = () => {
               }
               className="flex items-center gap-1"
             >
-              <UserCircle2
-                size={34}
-                className="text-zinc-700"
-              />
+              <button
+            onClick={() => setUserMenuOption((prev) => !prev)}
+            className="flex items-center gap-2"
+            >
+            <div className="w-10 h-10 rounded-full bg-green-700 text-white flex items-center justify-center font-semibold text-lg shadow-sm">
+                {firstLetter}
+            </div>
+            </button>
 
               <ChevronDown
                 size={18}
