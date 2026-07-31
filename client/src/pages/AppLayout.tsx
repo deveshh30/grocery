@@ -3,6 +3,7 @@ import Banner from '../components/Banner'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
 import Features from '../components/Features'
+import Category from '../components/HomeCategories'
 
 const AppLayout = () => {
   return (
@@ -11,6 +12,8 @@ const AppLayout = () => {
       <Navbar/>
       <Hero/>
       <Features/>
+      <Category/>
+
       
 
       <main className='min-h-screen'>
