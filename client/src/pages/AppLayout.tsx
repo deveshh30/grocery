@@ -4,6 +4,7 @@ import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
 import Features from '../components/Features'
 import Category from '../components/HomeCategories'
+import ProductGrid from '../components/ProductGrid'
 
 const AppLayout = () => {
   return (
@@ -13,6 +14,7 @@ const AppLayout = () => {
       <Hero/>
       <Features/>
       <Category/>
+      <ProductGrid/>
 
       
 
