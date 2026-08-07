@@ -5,6 +5,9 @@ import Hero from '../components/Hero'
 import Features from '../components/Features'
 import Category from '../components/HomeCategories'
 import ProductGrid from '../components/ProductGrid'
+import DownloadBanner from '../components/DownloadBanner'
+import Newsletter from '../components/NewsLetter'
+import Footer from '../components/Footer'
 
 const AppLayout = () => {
   return (
@@ -15,6 +18,9 @@ const AppLayout = () => {
       <Features/>
       <Category/>
       <ProductGrid/>
+      <DownloadBanner/>
+      <Newsletter/>
+      <Footer/> 
 
       
 
@@ -22,8 +28,6 @@ const AppLayout = () => {
         <Outlet/>
       </main> 
 
-      <p>footer</p> 
-      <p>cartSidebar</p> 
     </>
   )
 }
